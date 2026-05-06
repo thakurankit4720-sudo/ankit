@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <style>
+        body{
+            background-color: black;
+            color: white;
+
+        }
+        .ankit{
+            background-color:skyblue;
+            color: black;
+            width: 300px;
+            height: 200px;
+            margin: auto;
+            padding: 110px;
+            border-radius: 110px;
+            font-size: large;
+
+
+        }
+        .btn{
+            width: 100px;
+            height: 40px;
+            margin: 20px;
+            border-radius: 25px;
+            background-color: black;
+            color: white;
+            border: none;
+
+
+        }
+        h1{
+            text-align: center;
+            color: turquoise;
+        }
+        .btn:hover{
+            background-color: turquoise;
+            color: black;
+            cursor: pointer;
+        }
+        .btn:active{
+            background-color: white;
+            color: black;
+        }
+        input{
+            width: 150px;
+            height: 20px;
+            border-radius: 15px;
+            border: 5px solid white;
+            padding: 5px;
+        }
+
+    </style>
+    
+</head>
+<body>
+    <h1>Calculator</h1>
+    <div class="ankit">
+        F Value <input type="text" id="ankit"><br><br>
+        S Value <input type="text" id="ankii"><br><br>
+        <input type="button" value="+" id="anuj" class="btn">
+        <input type="button" value="-" id="abhi" class="btn">
+        <input type="button" value="*" id="abhii" class="btn">
+        <input type="button" value="/" id="abhiii" class="btn">
+        calculate vaule<input type="text" id="aa"><br>
+    </div>
+    <form>
+    <script>
+        document.getElementById("anuj").addEventListener("click", function(){
+            var a = parseInt(document.getElementById("ankit").value);
+            var b = parseInt(document.getElementById("ankii").value);
+            var c = a + b;
+            document.getElementById("aa").value = c;
+        });
+        document.getElementById("abhi").addEventListener("click", function(){
+            var a = parseInt(document.getElementById("ankit").value);
+            var b = parseInt(document.getElementById("ankii").value);
+            var c = a - b;
+            document.getElementById("aa").value = c;
+        });
+        document.getElementById("abhii").addEventListener("click", function(){
+            var a = parseInt(document.getElementById("ankit").value);
+            var b = parseInt(document.getElementById("ankii").value);
+            var c = a * b;
+            document.getElementById("aa").value = c;
+        });
+        document.getElementById("abhiii").addEventListener("click", function(){
+            var a = parseInt(document.getElementById("ankit").value);
+            var b = parseInt(document.getElementById("ankii").value);
+            var c = a / b;
+            document.getElementById("aa").value = c;
+        });
+    </script>
+    </form>
+</body>
+</html>

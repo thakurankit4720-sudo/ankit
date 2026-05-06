@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Class Change Project</title>
+
+  <style>
+    .box {
+      width: 200px;
+      height: 200px;
+      background-color: lightblue;
+      margin: 20px;
+      transition: 0.3s;
+    }
+
+    .active {
+      background-color: red;
+      transform: scale(1.2);
+      border-radius: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="box" id="box"></div>
+
+  <button onclick="changeClass()">Click Me</button>
+
+  <script>
+    function changeClass() {
+      let box = document.getElementById("box")
+      box.classList.toggle("active")
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Mouse Move Example</h1>
+    <div id="mydiv" style="width: 200px; height: 200px; background-color: rgb(211, 211, 211);">
+        Move Mouse Inside
+    </div>
+    <script>
+        document.getElementById("mydiv").addEventListener("mousemove", function(){
+            alert("Mouse Moved Inside Div");
+        });
+    </script>
+</body>
+</html>
